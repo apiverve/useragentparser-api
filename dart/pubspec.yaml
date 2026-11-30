@@ -1,0 +1,16 @@
+name: apiverve_useragentparser
+description: "User Agent Parser parses user agent strings to extract browser, operating system, and hardware details. It identifies device types, CPU architecture, and bot traffic, so you can run user agent detection on every incoming HTTP request."
+version: 1.2.7
+homepage: https://apiverve.com/marketplace/useragentparser?utm_source=dart&utm_medium=referral&utm_content=homepage
+repository: https://github.com/apiverve/useragentparser-api/tree/main/dart
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  http: ^1.1.0
+  http_parser: ^4.0.0
+
+dev_dependencies:
+  lints: ^3.0.0
+  test: ^1.24.0
