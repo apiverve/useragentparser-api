@@ -13,7 +13,7 @@ Add this to your `pubspec.yaml`:
 
 ```yaml
 dependencies:
-  apiverve_useragentparser: ^1.2.8
+  apiverve_useragentparser: ^1.2.9
 ```
 
 Then run:
